@@ -1,0 +1,141 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* CORPO */
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* MENU */
+
+header{
+    background:#111;
+    color:white;
+    position:fixed;
+    width:100%;
+    top:0;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bfff;
+}
+
+/* BOTÃO */
+
+#temaBtn{
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+/* SEÇÕES */
+
+section{
+    min-height:100vh;
+    padding:120px 40px;
+}
+
+/* TÍTULOS */
+
+h2{
+    margin-bottom:20px;
+    color:#111;
+}
+
+/* CARDS */
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* FORMULÁRIO */
+
+form{
+    display:flex;
+    flex-direction:column;
+    max-width:500px;
+}
+
+input,
+textarea{
+    margin-bottom:15px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    height:150px;
+}
+
+form button{
+    padding:15px;
+    border:none;
+    background:#111;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#00bfff;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* TEMA ESCURO */
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .card{
+    background:#1f1f1f;
+}
+
+.dark h2{
+    color:white;
+}
